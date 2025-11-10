@@ -16,9 +16,7 @@ public class ConversorDecimalARomanos
         {
             int numeroAEvaluar = numero - 10;
 
-            var romano1 = ConvertirEntre1Y9(numeroAEvaluar);
-        
-            romano = "X" + romano1;
+            romano = "X" + ConvertirEntre1Y9(numeroAEvaluar);
         }
 
         else
