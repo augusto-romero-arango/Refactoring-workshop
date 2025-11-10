@@ -5,15 +5,15 @@ public class ConversorDecimalARomanos
     public string Convertir(int numero)
     {
         string romano;
-        
-     
+
+
         if (numero is > 0 and <= 9)
         {
             romano = ConvertirEntre1Y9(numero);
         }
         else if (numero == 10)
             romano = "X";
-        else if (numero is >10 and <= 19)
+        else if (numero is > 10 and <= 19)
         {
             romano = ConvertirEntre1Y19(numero);
         }
@@ -30,17 +30,20 @@ public class ConversorDecimalARomanos
         string diezEnRomano = "X";
         int diez = 10;
         int numeroAEvaluar = numero - diez;
+
+        // if (numeroAEvaluar is > 0 and <=  3)
+        //     romano = new string('I', numeroAEvaluar);
+        // else if (numeroAEvaluar == 4)
+        //     romano = "IV";
+        // else if (numeroAEvaluar ==  5)
+        //     romano = "V";
+        // else if (numeroAEvaluar is > 5 and  <= 8)
+        //     romano = "V" + new string('I', numeroAEvaluar - 5);
+        // else
+        //     romano = "IX";
+
+        romano = ConvertirEntre1Y9(numeroAEvaluar);
         
-        if (numeroAEvaluar is > 0 and <=  3)
-            romano = new string('I', numeroAEvaluar);
-        else if (numeroAEvaluar == 4)
-            romano = "IV";
-        else if (numeroAEvaluar ==  5)
-            romano = "V";
-        else if (numeroAEvaluar is > 5 and  <= 8)
-            romano = "V" + new string('I', numeroAEvaluar - 5);
-        else
-            romano = "IX";
         return diezEnRomano + romano;
     }
 
@@ -56,7 +59,7 @@ public class ConversorDecimalARomanos
         else if (numero is > 5 and <= 8)
             romano = "V" + new string('I', numero - 5);
         else
-            romano =  "IX";
+            romano = "IX";
         return romano;
     }
 }
