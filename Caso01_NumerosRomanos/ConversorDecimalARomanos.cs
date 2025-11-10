@@ -16,9 +16,13 @@ public class ConversorDecimalARomanos
 
             romano = "X" + ConvertirUnidadesARomano(numeroAEvaluar);
         }
-
         else
-            return "XX";
+        {
+            int numeroAEvaluar = numero - 20;
+
+            romano = "XX" + ConvertirUnidadesARomano(numeroAEvaluar);
+        }
+
 
         return romano;
     }

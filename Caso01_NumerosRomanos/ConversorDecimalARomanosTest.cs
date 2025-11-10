@@ -195,8 +195,8 @@ public class ConversorNumerosRomanosTest
     [InlineData(25, "XXV")]
     [InlineData(26, "XXVI")]
     [InlineData(27, "XXVII")]
-    [InlineData(28, "XXVII")]
-    [InlineData(29, "XXVII")]
+    [InlineData(28, "XXVIII")]
+    [InlineData(29, "XXIX")]
     public void Si_esta_entre20Y29(int numero, string romanoEsperado)
     {
         var decimalesARomanos = new ConversorDecimalARomanos();
