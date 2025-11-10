@@ -15,22 +15,17 @@ public class ConversorDecimalARomanos
             romano = "X";
         else if (numero is > 10 and <= 19)
         {
-            romano = ConvertirEntre1Y19(numero);
+            int numeroAEvaluar = numero - 10;
+
+            var romano1 = ConvertirEntre1Y9(numeroAEvaluar);
+        
+            romano = "X" + romano1;
         }
 
         else
             return "XX";
 
         return romano;
-    }
-
-    private static string ConvertirEntre1Y19(int numero)
-    {
-        int numeroAEvaluar = numero - 10;
-
-        var romano = ConvertirEntre1Y9(numeroAEvaluar);
-        
-        return "X" + romano;
     }
 
     private static string ConvertirEntre1Y9(int numero)
