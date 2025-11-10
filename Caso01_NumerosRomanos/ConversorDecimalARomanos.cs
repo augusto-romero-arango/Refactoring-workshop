@@ -11,9 +11,8 @@ public class ConversorDecimalARomanos
         {
             romano = ConvertirEntre1Y9(numero);
         }
-        else if (numero == 10)
-            romano = "X";
-        else if (numero is > 10 and <= 19)
+       
+        else if (numero is >= 10 and <= 19)
         {
             int numeroAEvaluar = numero - 10;
 
