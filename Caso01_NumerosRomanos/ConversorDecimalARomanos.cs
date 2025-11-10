@@ -6,12 +6,10 @@ public class ConversorDecimalARomanos
     {
         string romano;
 
-
         if (numero is > 0 and <= 9)
         {
             romano = ConvertirUnidadesARomano(numero);
         }
-       
         else if (numero is >= 10 and <= 19)
         {
             int numeroAEvaluar = numero - 10;
@@ -33,7 +31,8 @@ public class ConversorDecimalARomanos
             4 => "IV",
             5 => "V",
             > 5 and <= 8 => "V" + new string('I', numero - 5),
-            _ => "IX"
+            9 => "IX",
+            _ => ""
         };
     }
 }
