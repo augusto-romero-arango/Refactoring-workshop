@@ -32,16 +32,16 @@ public class ConversorDecimalARomanos
         int numeroAEvaluar = numero - diez;
         
         if (numeroAEvaluar is > 0 and <=  3)
-            romano = diezEnRomano + new string('I', numeroAEvaluar);
+            romano = new string('I', numeroAEvaluar);
         else if (numeroAEvaluar == 4)
-            romano = diezEnRomano+"IV";
+            romano = "IV";
         else if (numeroAEvaluar ==  5)
-            romano = diezEnRomano+"V";
+            romano = "V";
         else if (numeroAEvaluar is > 5 and  <= 8)
-            romano = diezEnRomano+"V" + new string('I', numeroAEvaluar - 5);
+            romano = "V" + new string('I', numeroAEvaluar - 5);
         else
-            romano = diezEnRomano+"IX";
-        return romano;
+            romano = "IX";
+        return diezEnRomano + romano;
     }
 
     private static string ConvertirEntre1Y9(int numero)
