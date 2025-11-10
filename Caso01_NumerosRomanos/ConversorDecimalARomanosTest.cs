@@ -187,4 +187,24 @@ public class ConversorNumerosRomanosTest
         romano.Should().Be("XX");
     }
     
+    [Theory]
+    [InlineData(21, "XXI")]
+    [InlineData(22, "XXII")]
+    [InlineData(23, "XXIII")]
+    [InlineData(24, "XXIV")]
+    [InlineData(25, "XXV")]
+    [InlineData(26, "XXVI")]
+    [InlineData(27, "XXVII")]
+    [InlineData(28, "XXVII")]
+    [InlineData(29, "XXVII")]
+    public void Si_esta_entre20Y29(int numero, string romanoEsperado)
+    {
+        var decimalesARomanos = new ConversorDecimalARomanos();
+
+        string romano = decimalesARomanos.Convertir(numero);
+
+        romano.Should().Be(romanoEsperado);
+    }
+    
+    
 }
