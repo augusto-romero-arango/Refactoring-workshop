@@ -27,16 +27,18 @@ public class ConversorDecimalARomanos
     private static string ConvertirEntre1Y19(int numero)
     {
         string romano;
-        if (numero is > 10 + 0 and <= 10 + 3)
-            romano = "X" + new string('I', numero - 10);
-        else if (numero == 10 + 4)
-            romano = "X"+"IV";
-        else if (numero == 10 + 5)
-            romano = "X"+"V";
-        else if (numero is > 10 + 5 and <= 10 + 8)
-            romano = "X"+"V" + new string('I', numero - 10 +5);
+        string diezEnRomano = "X";
+        int diez = 10;
+        if (numero > diez + 0 && numero <= diez + 3)
+            romano = diezEnRomano + new string('I', numero - diez);
+        else if (numero == diez + 4)
+            romano = diezEnRomano+"IV";
+        else if (numero == diez + 5)
+            romano = diezEnRomano+"V";
+        else if (numero > diez + 5 && numero <= diez + 8)
+            romano = diezEnRomano+"V" + new string('I', numero - diez - 5);
         else
-            romano = "X"+"IX";
+            romano = diezEnRomano+"IX";
         return romano;
     }
 
