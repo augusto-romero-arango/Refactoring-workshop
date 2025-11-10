@@ -29,13 +29,13 @@ public class ConversorDecimalARomanos
         string romano;
         string diezEnRomano = "X";
         int diez = 10;
-        if (numero > diez + 0 && numero <= diez + 3)
+        if (numero - diez is > 0 and <=  3)
             romano = diezEnRomano + new string('I', numero - diez);
-        else if (numero == diez + 4)
+        else if (numero - diez == 4)
             romano = diezEnRomano+"IV";
-        else if (numero == diez + 5)
+        else if (numero -diez ==  5)
             romano = diezEnRomano+"V";
-        else if (numero > diez + 5 && numero <= diez + 8)
+        else if (numero -diez is > 5 and  <= 8)
             romano = diezEnRomano+"V" + new string('I', numero - diez - 5);
         else
             romano = diezEnRomano+"IX";
