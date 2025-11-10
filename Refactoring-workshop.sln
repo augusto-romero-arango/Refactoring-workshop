@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01_NumerosRomanos", "01_NumerosRomanos\01_NumerosRomanos.csproj", "{0E3DB806-D1E3-429B-8D89-6F4F26DE0EEB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Caso01_NumerosRomanos", "Caso01_NumerosRomanos\Caso01_NumerosRomanos.csproj", "{0E3DB806-D1E3-429B-8D89-6F4F26DE0EEB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
