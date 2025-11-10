@@ -27,17 +27,14 @@ public class ConversorDecimalARomanos
 
     private static string ConvertirEntre1Y9(int numero)
     {
-        string romano;
-        if (numero is > 0 and <= 3)
-            romano = new string('I', numero);
-        else if (numero == 4)
-            romano = "IV";
-        else if (numero == 5)
-            romano = "V";
-        else if (numero is > 5 and <= 8)
-            romano = "V" + new string('I', numero - 5);
-        else
-            romano = "IX";
+        string romano = numero switch
+        {
+            > 0 and <= 3 => new string('I', numero),
+            4 => "IV",
+            5 => "V",
+            > 5 and <= 8 => "V" + new string('I', numero - 5),
+            _ => "IX"
+        };
         return romano;
     }
 }
